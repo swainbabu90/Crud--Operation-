@@ -1,0 +1,15 @@
+.btn-update {
+  background-color: #16a34a;   /* green */
+  color: #ffffff;
+  padding: 8px 18px;
+  font-size: 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-update:hover {
+  background-color: #15803d;
+  transform: translateY(-1px);
+}

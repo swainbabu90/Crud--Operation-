@@ -1,0 +1,127 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #f8fafc,
+    #eef2ff,
+    #f1f5f9
+  );
+}
+
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Heading */
+.container h2 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: #1f2937;
+}
+
+/* Card */
+.table-container {
+   background: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.1),
+    0 1px 0 rgba(255, 255, 255, 0.4) inset;
+
+}
+
+/* Add button */
+.btn-add {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 10px 20px;
+  background: #2563eb;
+  color: #ffffff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.btn-add:hover {
+  background: #1d4ed8;
+}
+
+/* Table */
+.student-table {
+  width: 100%;
+  border-collapse: separate;   /* IMPORTANT */
+  border-spacing: 0 12px;      /* Space between rows */
+}
+
+/* Header */
+.student-table thead th {
+  padding: 12px 24px;          /* Space between columns */
+  text-align: left;
+  font-size: 15px;
+  font-weight: 600;
+  color: #374151;
+}
+
+/* Table body */
+.student-table tbody td {
+  padding: 14px 24px;          /* Distance between ID & Name */
+  background: #f9fafb;
+  font-size: 14px;
+  color: #111827;
+}
+
+/* Rounded row effect */
+.student-table tbody tr td:first-child {
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+
+.student-table tbody tr td:last-child {
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+/* Hover */
+.student-table tbody tr:hover td {
+  background: #f3f4f6;
+}
+
+/* Actions column */
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* Buttons */
+.btn {
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 6px;
+  color: #ffffff;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-info {
+  background: #0ea5e9;
+}
+
+.btn-primary {
+  background: #22c55e;
+}
+
+.btn-danger {
+  background: #ef4444;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
